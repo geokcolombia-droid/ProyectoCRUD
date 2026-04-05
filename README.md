@@ -1,4 +1,4 @@
-# Proyecto CRUD Java - SENA
+# Proyecto CRUD Java
 
 ## Descripción
 Sistema CRUD desarrollado en Java utilizando JDBC y MySQL.
